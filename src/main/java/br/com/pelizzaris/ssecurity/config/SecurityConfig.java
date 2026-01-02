@@ -18,9 +18,9 @@ import org.springframework.security.web.authentication.UsernamePasswordAuthentic
 @EnableWebSecurity
 public class SecurityConfig {
 
-    private final securityFilter secutiryFilter;
+    private final SecurityFilter secutiryFilter;
 
-    public SecurityConfig(securityFilter secutiryFilter) {
+    public SecurityConfig(SecurityFilter secutiryFilter) {
         this.secutiryFilter = secutiryFilter;
     }
 
